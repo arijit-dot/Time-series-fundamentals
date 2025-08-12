@@ -4,7 +4,7 @@
 This project demonstrates **end-to-end time series forecasting** techniques in Python using `statsforecast` and related libraries.  
 It covers baseline models, ARIMA, cross-validation, forecasting with exogenous features, prediction intervals, and evaluation metrics — all with practical code examples.
 
-## 🗂 Project Structure
+
 
 
 ## 📊 Features Covered
